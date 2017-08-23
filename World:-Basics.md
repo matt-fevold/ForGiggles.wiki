@@ -8,4 +8,6 @@ would turn into a world looking like this
     25  
     36
 
+and the idea is that each of the numbers is actually another list of objects.
+
 TODO
